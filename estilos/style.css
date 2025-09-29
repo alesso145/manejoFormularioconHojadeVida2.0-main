@@ -40,3 +40,8 @@ th{
 tr:nth-child(even){
     background-color: aqua;
 }
+/*pseudo hover*/
+
+tr:hover{
+    background-color:aquamarine ;
+}
